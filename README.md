@@ -30,9 +30,6 @@ Os códigos foram escritos a partir de 2021 e podem pedir ajustes nas versões a
 
 O arquivo [LICENSE](LICENSE) vale **só para o código que eu escrevi**. Ele não cobre trechos de outras pessoas, que continuam sendo dos seus autores e estão creditados no README do projeto. As bibliotecas seguem as próprias licenças.
 
-Projetos com trechos de terceiros: [Envio de sensor para o Blynk](blynk-envio-de-sensor/), [Relé com ESP-01 pelo Blynk](rele-esp01-blynk/).
-
-
 ## Outras coleções
 
 - [Projetos com Arduino](https://github.com/3DostoProjects/arduino-projetos)
